@@ -17,5 +17,11 @@ Execute the following in the command terminal
 
 The preceding commands *changed the directory* to Sites and then invoked the *code* executable which will open the *mpashworth* folder in Visual Studio Code.
 
+![Visual Studio Code](https://res.cloudinary.com/yellowfire/image/upload/v1579632147/MPAshworth/00-Visual_Code_Folder.png)
+
+
+
+
+
 
 
