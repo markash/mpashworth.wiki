@@ -28,7 +28,31 @@ The [https://gohugo.io/getting-started/quick-start/](Hugo Quick Start) guide mak
 
 Read the tutorial on opening the [https://code.visualstudio.com/docs/editor/integrated-terminal](Integrated Terminal) from the Visual Studio Code web site.
 
-![https://res.cloudinary.com/yellowfire/image/upload/v1579633090/MPAshworth/00-Visual_Code_Terminal.png](Visual Code Terminal)
+![Visual Code Terminal](https://res.cloudinary.com/yellowfire/image/upload/v1579633090/MPAshworth/00-Visual_Code_Terminal.png)
+
+# Committing code changes
+
+Once a piece of work is completed, it needs to be checked into the version control system (i.e. Github in this instance). The following command commits the code changes made the in the *mpashworth* folder to the local repository on the development machine.
+
+From the terminal window execute the following to add all the files to the change list
+
+> git add .
+
+From the terminate window execute the following to commit the change with an appropriate commit message
+
+> git commit -m "Initial commit"
+
+Of course we could also use Visual Studio Code to perform the same action and to do this please have a look at the [https://code.visualstudio.com/Docs/editor/versioncontrol#_commit](Git commit entry) on the Visual Studio Code documentation.
+
+# Pushing to the remote repository
+
+Once the code is committed, the changes need to be pushed to the remote repository so that other developers and automated processed can fetch the latest code. 
+
+From the terminal window execute the following to push the changes to the master branch
+
+> git push origin master
+
+Have a look at the [https://code.visualstudio.com/docs/introvideos/versioncontrol](Youtube) video describing using Git within Visual Studio Code. 
 
 
 
