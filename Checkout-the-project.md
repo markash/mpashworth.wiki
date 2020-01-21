@@ -44,9 +44,9 @@ From the terminate window execute the following to commit the change with an app
 
 Of course we could also use Visual Studio Code to perform the same action and to do this please have a look at the [https://code.visualstudio.com/Docs/editor/versioncontrol#_commit](Git commit entry) on the Visual Studio Code documentation.
 
-![https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Add.png](Git add)
+![Git add](https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Add.png)
 
-![https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Commit.png](Git commit)
+![Git commit](https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Commit.png)
 
 # Pushing to the remote repository
 
@@ -56,7 +56,7 @@ From the terminal window execute the following to push the changes to the master
 
 > git push origin master
 
-![https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Push.png](Git push)
+![Git push](https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Visual_Code_Git_Push.png)
 
 Have a look at the [https://code.visualstudio.com/docs/introvideos/versioncontrol](Youtube) video describing using Git within Visual Studio Code. 
 
@@ -64,7 +64,7 @@ Have a look at the [https://code.visualstudio.com/docs/introvideos/versioncontro
 
 Once the changes have been pushed to the master branch, it can be viewed on Github.
 
-![https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Github_Initial_Checkin.png](Github Initial Checkin)
+![Github Initial Checkin](https://res.cloudinary.com/yellowfire/image/upload/v1579634406/MPAshworth/00-Github_Initial_Checkin.png)
 
 
 
