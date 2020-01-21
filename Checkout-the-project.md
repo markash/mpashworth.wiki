@@ -22,7 +22,13 @@ The preceding commands *changed the directory* to the `Sites` folder and then in
 
 ![Visual Studio Code](https://res.cloudinary.com/yellowfire/image/upload/v1579632147/MPAshworth/00-Visual_Code_Folder.png)
 
+# Opening the terminal in Visual Studio Code
 
+The [https://gohugo.io/getting-started/quick-start/](Hugo Quick Start) guide makes use of the command line terminal to perform many of the actions on the web site. Visual Studio Code provides a terminal window where these commands can be executed and we can use the Git integration to perform commits and publish back to the Github repository.
+
+Read the tutorial on opening the [https://code.visualstudio.com/docs/editor/integrated-terminal](Integrated Terminal) from the Visual Studio Code web site.
+
+![https://res.cloudinary.com/yellowfire/image/upload/v1579633090/MPAshworth/00-Visual_Code_Terminal.png](Visual Code Terminal)
 
 
 
