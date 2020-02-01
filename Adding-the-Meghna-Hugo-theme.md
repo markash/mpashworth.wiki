@@ -17,3 +17,11 @@ Here is the output of the command
 To apply the theme, the theme resources need to be copied from the *exampleSite* folder located in themes\meghna-hugo\exampleSite to the root of the *mpashworth* site, effectively overwriting the content, data, i18n, static and config.toml.
 
 ![Applying the theme](https://res.cloudinary.com/yellowfire/image/upload/v1580560524/MPAshworth/00-Applying_Theme.png)
+
+# Run Hugo
+
+Running Hugo with the new theme and content applied should render now instead of a blank page seen thus far.
+
+> hugo server -D
+
+![Site With New Theme](https://res.cloudinary.com/yellowfire/image/upload/v1580560921/MPAshworth/00-After_Applying_Theme.png)
