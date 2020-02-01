@@ -4,7 +4,7 @@ The following is a revision of the Meghna install guide found [here](http://demo
 
 # Adding a theme as a Git submodule
 
-The following command will clone the Meghna-Hugo theme into the themes\meghna-hugo directory
+The following command will make the Meghna-Hugo theme a Git submodule of our repository. The files will be cloned into the themes\meghna-hugo directory from where we will copy those into the root folder of our web site.
 
 ![Git Submodule Command](https://res.cloudinary.com/yellowfire/image/upload/v1580560523/MPAshworth/00-Add_Git_Submodule_Command.png)
 
